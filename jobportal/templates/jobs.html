@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h2>Available Job Listings</h2>
+    <ul>
+        {% for job in jobs %}
+            <li>
+                <strong>{{ job.title }}</strong> at {{ job.company }} ({{ job.location }})
+                <a href="#">Apply Now</a>
+            </li>
+        {% endfor %}
+    </ul>
+{% endblock %}
